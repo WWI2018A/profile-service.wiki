@@ -1,0 +1,1 @@
+Hey, ich weiß nicht worunter man das am besten Postet, aber hier ist eine kurze Erklärung zum konvertieren und filtern mit Cloudinary =). https://cloudinary.com/documentation/node_integration
